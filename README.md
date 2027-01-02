@@ -14,13 +14,14 @@ deeply into `AI`, `autonomous agents`, and `practical automation` - most of my t
 
 i learn best by shipping - switching between practical tools built for real problems and small experiments i keep breaking and refining along the way.
 
-i also share what i learn across youtube, tiktok, and instagram, and keep a few selected things on my [portfolio](https://luisangelum-portfolio.vercel.app) - links right below.
+i also share what i learn across youtube, tiktok, instagram, and x, and keep a few selected things on my [portfolio](https://luisangelum-portfolio.vercel.app) - links right below.
 
 > if you're building cool things too, reach out - let's cook.
 
 <br />
 
 <p align="left">
+  <a href="https://x.com/LuisAngelum"><img src="./assets/links/x.svg" height="30" alt="x" /></a>&nbsp;
   <a href="https://www.youtube.com/@luisangel_dev"><img src="./assets/links/youtube.svg" height="30" alt="youtube" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/luis-umina-navia/"><img src="./assets/links/linkedin.svg" height="30" alt="linkedin" /></a>&nbsp;
   <a href="https://www.tiktok.com/@luisangel.dev"><img src="./assets/links/tiktok.svg" height="30" alt="tiktok" /></a>&nbsp;
